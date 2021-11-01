@@ -14,8 +14,8 @@ Please use these status icons for the status column:
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_plus_sign:  | Chirayu              | [Yocto Setup on Client Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/1) |
 | Sprint 1     | :heavy_plus_sign:       | Shrikant              | [Yocto Setup on Server Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/2) |
-| Sprint 1     | :heavy_plus_sign:       | Chirayu             | Fingerprint sensor interfacing 
-| Sprint 1     | :heavy_plus_sign:       | Shrikant             | Temperature and LCD Interfacing
+| Sprint 1     | :heavy_plus_sign:       | Chirayu             | [Fingerprint sensor interfacing](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/4) 
+| Sprint 1     | :heavy_plus_sign:       | Shrikant             | [Temperature Sensor and LCD Display Interfacing](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/3)
 | Sprint 2     | :heavy_plus_sign:       | Chirayu             | Implementing Message Queue 
 | Sprint 2     | :heavy_plus_sign:       | Shrikant             | Socket Server implementation
 | Sprint 3     | :heavy_plus_sign:       | Chirayu             | Client code integration
