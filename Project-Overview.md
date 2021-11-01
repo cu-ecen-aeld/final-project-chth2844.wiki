@@ -44,15 +44,17 @@ We request X additional repositories for application Y and Z.
 
 ## Team project members:
 
-Shrikant Nimhan
+**Shrikant Nimhan**
 
-* Interfacing Temperature sensor with server board and LCD Display with client board 
+* Interfacing Temperature sensor with server board 
+* Interfacing LCD Display with client board 
 * Building Yocto Image for server board
 
-Chirayu Thakur.
+**Chirayu Thakur**
 
 * Interfacing Fingerprint sensor with server board 
 * Building Yocto Image for client board 
+* Implementing Message Queue for inter process communication
 
 # Schedule Page
 [Schedule Page](https://github.com/cu-ecen-aeld/final-project-chth2844/wiki/Project-Schedule)
