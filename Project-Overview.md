@@ -1,6 +1,8 @@
 
 
 # Overview
+The aim of this project is to create a custom embedded Linux distribution for Raspberry Pi consisting of a minimum required functionality for the project application. The motivation for the application is to better the existing fingerprint based attendance system by adding another security layer to check the users body temperature. The project application consists of Raspberry Pi as the main processor,MLX90614 which is a non contact body temperature sensor, GT-521F32 which is a fingerprint sensor and a graphic LCD for displaying login status and other details to the user.
+
 
 
 
@@ -15,13 +17,19 @@ We will be using two Raspberry Pi Model 3B's, one Nokia 5110 LCD display, one GT
 [LCD Display](https://github.com/sparkfun/GraphicLCD_Nokia_5110.git) 
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+Following content will be utilized from the assignments  
+* socket-server implementation 
+* yocto based image generation
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+Following new content will be added to the project
+* Implementation of I2C protocol for sensor interface
+* Implementation of SPI protocol for sensor interface
+* Implementation of UART protocol for sensor interface
+* Implementation of Message queues for Inter Process Communication
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+N/A
 
 # Source Code Organization
 TBD: Modify the content below:
@@ -34,12 +42,17 @@ We request X additional repositories for application Y and Z.
 
 # Group Overview
 
-
 ## Team project members:
 
-Shrikant Nimhan.
+Shrikant Nimhan
+
+* Interfacing Temperature sensor with server board and LCD Display with client board 
+* Building Yocto Image for client board
 
 Chirayu Thakur.
+
+* Interfacing Fingerprint sensor with server board 
+* Building Yocto Image for server board 
 
 # Schedule Page
 [Schedule Page](https://github.com/cu-ecen-aeld/final-project-chth2844/wiki/Project-Schedule)
