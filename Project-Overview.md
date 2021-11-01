@@ -47,12 +47,12 @@ We request X additional repositories for application Y and Z.
 Shrikant Nimhan
 
 * Interfacing Temperature sensor with server board and LCD Display with client board 
-* Building Yocto Image for client board
+* Building Yocto Image for server board
 
 Chirayu Thakur.
 
 * Interfacing Fingerprint sensor with server board 
-* Building Yocto Image for server board 
+* Building Yocto Image for client board 
 
 # Schedule Page
 [Schedule Page](https://github.com/cu-ecen-aeld/final-project-chth2844/wiki/Project-Schedule)
