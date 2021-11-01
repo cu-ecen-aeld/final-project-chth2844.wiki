@@ -12,5 +12,5 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Chirayu              | [Yocto Setup on client Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/1) |
+| Sprint 1     | :heavy_plus_sign:  | Chirayu              | [Yocto Setup on Client Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/1) |
 | Sprint 1     | :heavy_plus_sign:       | Shrikant              | [Yocto Setup on Server Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/2) |
