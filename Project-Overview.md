@@ -34,9 +34,9 @@ N/A
 # Source Code Organization
 
 
-Yocto Repository will be hosted at : https://github.com/cu-ecen-aeld/final-project-shni9045 .
+[Yocto Build Repository](https://github.com/cu-ecen-aeld/final-project-shni9045 ).
 
-Application code will be hosted at : 
+[Source Code Repository](https://github.com/cu-ecen-aeld/final-project-chth2844.git)
 
 
 # Group Overview
