@@ -11,8 +11,8 @@ The target Build System used in this project is Yocto.
 We will be using two Raspberry Pi Model 3B's, one Nokia 5110 LCD display, one GT-521F32 Fingerprint Sensor and one MLX90614 temperature sensor
 
 # Open Source Projects Used
-Fingerprint Sensor: https://github.com/sparkfun/Fingerprint_Scanner-TTL \
-LCD Display: https://github.com/sparkfun/GraphicLCD_Nokia_5110.git 
+[Fingerprint Sensor](https://github.com/sparkfun/Fingerprint_Scanner-TTL) \
+[LCD Display](https://github.com/sparkfun/GraphicLCD_Nokia_5110.git) 
 
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
