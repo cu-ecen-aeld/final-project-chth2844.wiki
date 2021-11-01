@@ -32,13 +32,10 @@ Following new content will be added to the project
 N/A
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Yocto Repository will be hosted at : https://github.com/cu-ecen-aeld/final-project-shni9045 .
 
-We request X additional repositories for application Y and Z.
 
 # Group Overview
 
