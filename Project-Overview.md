@@ -46,12 +46,13 @@ N/A
 
 * Interfacing Temperature sensor with server board 
 * Interfacing LCD Display with client board 
-* Building Yocto Image for server board
+* GUI interface for client
+* Building Yocto Image for client board
 
 **Chirayu Thakur**
 
 * Interfacing Fingerprint sensor with server board 
-* Building Yocto Image for client board 
+* Building Yocto Image for server board 
 * Implementing Message Queue for inter process communication
 
 # Schedule Page
