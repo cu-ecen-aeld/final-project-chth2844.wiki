@@ -10,7 +10,7 @@ The aim of this project is to create a custom embedded Linux distribution for Ra
 The target Build System used in this project is Yocto.
 
 # Hardware Platform
-We will be using two Raspberry Pi Model 3B's, one Nokia 5110 LCD display, one GT-521F32 Fingerprint Sensor and one MLX90614 temperature sensor
+We will be using two Raspberry Pi Model 3B's, one 16X2 LCD display, one GT-521F32 Fingerprint Sensor and one MLX90614 temperature sensor
 
 # Open Source Projects Used
 [Fingerprint Sensor](https://github.com/sparkfun/Fingerprint_Scanner-TTL) \
