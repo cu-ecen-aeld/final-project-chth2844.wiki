@@ -24,7 +24,6 @@ Following content will be utilized from the assignments
 # New Content
 Following new content will be added to the project
 * Implementation of I2C protocol for sensor interface
-* Implementation of SPI protocol for sensor interface
 * Implementation of UART protocol for sensor interface
 * Implementation of Message queues for Inter Process Communication
 
