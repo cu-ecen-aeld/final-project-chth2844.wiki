@@ -3,7 +3,7 @@
 # Overview
 The aim of this project is to create a custom embedded Linux distribution for Raspberry Pi consisting of a minimum required functionality for the project application. The motivation for the application is to better the existing fingerprint based attendance system by adding another security layer to check the users body temperature. The project application consists of Raspberry Pi as the main processor,MLX90614 which is a non contact body temperature sensor, GT-521F32 which is a fingerprint sensor and a graphic LCD for displaying login status and other details to the user.
 
-![Block Diagram](https://github.com/cu-ecen-aeld/final-project-chth2844/blob/main/images/AESD_Pro_imgbd.png)
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-chth2844/blob/main/images/Image%20from%20iOS.png)
 
 
 # Target Build System
