@@ -5,6 +5,9 @@ The aim of this project is to create a custom embedded Linux distribution for Ra
 
 ![Block Diagram](https://github.com/cu-ecen-aeld/final-project-chth2844/blob/main/images/Image%20from%20iOS.png)
 
+## Motivation
+To improvise the existing secure attendance systems by adding a layer to check if the persons body temperature is within threshold. This application finds its place in a post-covid pandemic world.
+
 
 # Target Build System
 The target Build System used in this project is Yocto.
