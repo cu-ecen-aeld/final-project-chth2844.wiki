@@ -18,6 +18,6 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_plus_sign:       | Shrikant             | [Temperature Sensor and LCD Display Interfacing](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/3)
 | Sprint 2     | :heavy_plus_sign:       | Chirayu             | Implementing Message Queue 
 | Sprint 2     | :heavy_plus_sign:       | Shrikant             | Socket Server implementation
-| Sprint 3     | :heavy_plus_sign:       | Chirayu             | Client code integration
-| Sprint 3     | :heavy_plus_sign:       | Shrikant             | Server code integration
+| Sprint 3     | :x:       | Chirayu             | Client code integration
+| Sprint 3     | :x:       | Shrikant             | Server code integration
 
