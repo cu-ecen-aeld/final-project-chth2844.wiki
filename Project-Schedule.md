@@ -20,7 +20,8 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:       | Shrikant              | [Enable & Test Wi-Fi SSH connectivity on Client Pi](https://github.com/cu-ecen-aeld/final-project-shni9045/issues/5) |
 | Sprint 2     | :heavy_check_mark:       | Shrikant              | [Enable & Test GPIO sysfs Interface](https://github.com/cu-ecen-aeld/final-project-shni9045/issues/7) |
 | Sprint 2     | :heavy_plus_sign:       | Shrikant              | [Simple GUI application](https://github.com/cu-ecen-aeld/final-project-shni9045/issues/6) |
-| Sprint 2     | :heavy_plus_sign:  | Chirayu              | [SSH on Server Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/7) | 
+| Sprint 2     | :heavy_check_mark:   | Chirayu              | [Enable & Test Wi-Fi SSH connectivity on Server Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/7) | 
+| Sprint 2     | :heavy_check_mark:   | Chirayu              | [Enable & Test Wi-Fi SSH connectivity on Server Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/7) | 
 | Sprint 2     | :heavy_plus_sign:  | Chirayu              | [Fingerprint Sensor Interface](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/8) | 
 
 
