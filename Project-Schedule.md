@@ -19,12 +19,11 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:  | Chirayu              | [Yocto Setup on Server Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/6) |
 | Sprint 2     | :heavy_check_mark:       | Shrikant              | [Enable & Test Wi-Fi SSH connectivity on Client Pi](https://github.com/cu-ecen-aeld/final-project-shni9045/issues/5) |
 | Sprint 2     | :heavy_check_mark:       | Shrikant              | [Enable & Test GPIO sysfs Interface](https://github.com/cu-ecen-aeld/final-project-shni9045/issues/7) |
+| Sprint 2     | :heavy_check_mark:      | Shrikant              | [Check if Temperature sensor is operational and Enable & Test i2c module on Client pi ](https://github.com/cu-ecen-aeld/final-project-shni9045/issues/8) |
 | Sprint 2     | :heavy_plus_sign:       | Shrikant              | [Simple GUI application](https://github.com/cu-ecen-aeld/final-project-shni9045/issues/6) |
 | Sprint 2     | :heavy_check_mark:   | Chirayu              | [Enable & Test Wi-Fi SSH connectivity on Server Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/7) | 
-| Sprint 2     | :heavy_check_mark:   | Chirayu              | [UART Loopback Test on Yocto Build for Server Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/10) | 
-| Sprint 2     | :heavy_check_mark:   | Chirayu              | [Test out fingerprint Sensor on Arduino IDE](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/9) | 
-| Sprint 3     | :heavy_plus_sign:  | Chirayu              | [Fingerprint Sensor Interface](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/8) | 
-| Sprint 3     | :heavy_plus_sign:  | Chirayu              | [SSH Client Server Communication Test](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/11) | 
+| Sprint 2     | :heavy_check_mark:   | Chirayu              | [Enable & Test Wi-Fi SSH connectivity on Server Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/7) | 
+| Sprint 2     | :heavy_plus_sign:  | Chirayu              | [Fingerprint Sensor Interface](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/8) | 
 
 
 
