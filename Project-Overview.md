@@ -66,7 +66,6 @@ N/A
 
 * Interfacing Fingerprint sensor with server board 
 * Building Yocto Image for server board 
-* Implementing Message Queue for inter process communication
 
 # Schedule Page
 [Schedule Page](https://github.com/cu-ecen-aeld/final-project-chth2844/wiki/Project-Schedule)
