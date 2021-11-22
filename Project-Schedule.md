@@ -26,9 +26,9 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:   | Chirayu              | [Test out fingerprint Sensor on Arduino IDE](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/9) | 
 | Sprint 3     | :heavy_check_mark:        | Shrikant              | [Interface Temperature Sensor to Client Pi](https://github.com/cu-ecen-aeld/final-project-shni9045/issues/9) |
 | Sprint 3     | :heavy_check_mark:      | Shrikant              | [Create GUI application for displaying Temperature and other specifications](https://github.com/cu-ecen-aeld/final-project-shni9045/issues/10) |
-| Sprint 3     | :heavy_check_mark:      | Shrikant              | [Client Socket communication](https://github.com/cu-ecen-aeld/final-project-shni9045/issues/11) |
+| Sprint 3     | :heavy_check_mark:      | Shrikant              | [Client Socket communication on Client Pi](https://github.com/cu-ecen-aeld/final-project-shni9045/issues/11) |
 | Sprint 3     | :heavy_check_mark:  | Chirayu              | [UART User Space Fingerprint Sensor Driver interface with Server Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/8) | 
-| Sprint 3     | :heavy_check_mark:  | Chirayu              | [Socket Server Communication on Server Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/11) | 
+| Sprint 3     | :heavy_check_mark:  | Chirayu              | [Server Socket Communication on Server Pi](https://github.com/cu-ecen-aeld/final-project-chth2844/issues/11) | 
 
 
 
