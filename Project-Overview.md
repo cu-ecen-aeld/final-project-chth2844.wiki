@@ -66,6 +66,7 @@ N/A
 
 * Interfacing Fingerprint sensor with server board 
 * Building Yocto Image for server board 
+* Enable & Test Wi-Fi SSH connectivity on Server Pi
 
 # Schedule Page
 [Schedule Page](https://github.com/cu-ecen-aeld/final-project-chth2844/wiki/Project-Schedule)
