@@ -46,9 +46,9 @@ N/A
 # Source Code Organization
 
 
-[Client Yocto Build & Code Repository](https://github.com/cu-ecen-aeld/final-project-shni9045 ).
+[Client Yocto Build & Sensors Code Repository](https://github.com/cu-ecen-aeld/final-project-shni9045 ).
 
-[server Ycoto Build & Code Repository](https://github.com/cu-ecen-aeld/final-project-chth2844.git)
+[server Ycoto Build  Repository](https://github.com/cu-ecen-aeld/final-project-chth2844.git)
 
 
 # Group Overview
@@ -59,14 +59,17 @@ N/A
 
 * GUI interface for client
 * Interfacing Temperature sensor with server board 
-* Client server socked implementation
+* Client socket implementation
 * Building Yocto Image for client board
+* Temperature Sensor Message Queue communication
 
 **Chirayu Thakur**
 
 * Interfacing Fingerprint sensor with server board 
+* Server socket implementation
 * Building Yocto Image for server board 
-* Enable & Test Wi-Fi SSH connectivity on Server Pi
+* Fingerprint Sensor Message Queue communication
+
 
 # Schedule Page
 [Schedule Page](https://github.com/cu-ecen-aeld/final-project-chth2844/wiki/Project-Schedule)
