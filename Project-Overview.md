@@ -59,6 +59,7 @@ N/A
 
 * GUI interface for client
 * Interfacing Temperature sensor with server board 
+* Implementation of GPIO using sysfs interface
 * Client socket implementation
 * Building Yocto Image for client board
 * Temperature Sensor Message Queue communication
