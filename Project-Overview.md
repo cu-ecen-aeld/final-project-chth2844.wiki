@@ -74,3 +74,7 @@ N/A
 
 # Schedule Page
 [Schedule Page](https://github.com/cu-ecen-aeld/final-project-chth2844/wiki/Project-Schedule)
+
+# Student Video Demos Wiki
+[Shrikant's Demo Video Wiki Page](https://github.com/cu-ecen-aeld/final-project-chth2844/wiki/Shrikant's-Final-Project-Video)  
+[Chirayu's Demo Video Wiki Page](https://github.com/cu-ecen-aeld/final-project-chth2844/wiki/Chirayu's-Final-Project-Video)
