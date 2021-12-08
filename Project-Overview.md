@@ -62,14 +62,14 @@ N/A
 * Implementation of GPIO using sysfs interface
 * Client socket implementation
 * Building Yocto Image for client board
-* Temperature Sensor Message Queue communication
+* Sensor Message Queue communication
 
 **Chirayu Thakur**
 
 * Interfacing Fingerprint sensor with server board 
 * Server socket implementation
 * Building Yocto Image for server board 
-* Fingerprint Sensor Message Queue communication
+
 
 
 # Schedule Page
