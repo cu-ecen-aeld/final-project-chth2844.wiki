@@ -27,4 +27,4 @@ The video demonstrates the following
 
 * Creating Yocto Base Build Image on Raspberry Pi
 * Message Queue Implementation
-* Developing User Space Device Driver for UART Based Sensor
+* Developing User Space Driver for UART Based Sensor
