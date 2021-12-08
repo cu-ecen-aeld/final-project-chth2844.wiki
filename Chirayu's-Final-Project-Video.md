@@ -5,7 +5,7 @@ This project provides an overview of the Chirayu Thakur's contribution to the pr
 
 # Video Outline
 
-[Video Link](https://drive.google.com/file/d/1gVjRe4wsrHA4TppalkS1uuyrzlTMydAQ/view?usp=sharing)
+[Video Link](https://drive.google.com/file/d/1bB_ziJ3r7vOAKbYgx4gj3bNHvtAvDGr1/view?usp=sharing)
 
 The video demonstrates the following
 
